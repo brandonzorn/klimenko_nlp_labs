@@ -1312,6 +1312,7 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "nbconvert" },
     { name = "pandas-stubs" },
     { name = "scipy-stubs" },
 ]
@@ -1335,6 +1336,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "nbconvert", specifier = ">=7.17.2" },
     { name = "pandas-stubs", specifier = ">=3.1.2.261202" },
     { name = "scipy-stubs", specifier = ">=1.18.1.1" },
 ]
