@@ -3,6 +3,7 @@ name = "klimenko_nlp_labs"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
+    "gensim>=4.4.0",
     "ipykernel>=7.4.0",
     "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
@@ -11,9 +12,16 @@ dependencies = [
     "pandas>=3.0.6",
     "pymorphy3>=2.0.6",
     "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
     "seaborn>=0.13.2",
     "spacy>=3.8.16",
     "wordcloud>=1.9.6",
+]
+
+[dependency-groups]
+dev = [
+    "pandas-stubs>=3.1.2.261202",
+    "scipy-stubs>=1.18.1.1",
 ]
 
 [tool.ruff]

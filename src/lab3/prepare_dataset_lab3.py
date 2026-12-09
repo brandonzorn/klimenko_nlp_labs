@@ -3,9 +3,9 @@
 Тема: Классификация тональности отзывов (позитив/негатив)
 """
 
+import json
 import os
 import shutil
-import json
 
 BASE_DIR = "lab3_data"
 POS_DIR = os.path.join(BASE_DIR, "positive")
@@ -181,9 +181,9 @@ for name, text in test_reviews.items():
 
 # Метки для удобства (сохраняем в JSON)
 labels = {}
-for name in positive_reviews.keys():
+for name in positive_reviews:
     labels[name] = 1  # 1 = позитив
-for name in negative_reviews.keys():
+for name in negative_reviews:
     labels[name] = 0  # 0 = негатив
 
 with open(os.path.join(BASE_DIR, "labels.json"), "w", encoding="utf-8") as f:
