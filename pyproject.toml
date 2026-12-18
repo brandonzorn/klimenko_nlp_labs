@@ -1,7 +1,7 @@
 [project]
 name = "klimenko_nlp_labs"
 version = "0.1.0"
-requires-python = ">=3.13"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "gensim>=4.4.0",
     "ipykernel>=7.4.0",
@@ -16,8 +16,6 @@ dependencies = [
     "scipy>=1.18.1",
     "seaborn>=0.13.2",
     "spacy>=3.8.16",
-    "torch>=2.15.0",
-    "torchvision>=0.29.2",
     "transformers[torch]>=5.27.1",
     "wordcloud>=1.9.6",
 ]
@@ -31,6 +29,9 @@ dev = [
 
 [tool.ruff]
 line-length = 79
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu135"
 
 [tool.ruff.format]
 indent-style = "space"
