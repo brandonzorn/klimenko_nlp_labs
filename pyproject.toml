@@ -10,11 +10,15 @@ dependencies = [
     "nltk>=3.10.3",
     "numpy>=2.5.4",
     "pandas>=3.0.6",
+    "pyldavis>=3.4.1",
     "pymorphy3>=2.0.6",
     "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
     "seaborn>=0.13.2",
     "spacy>=3.8.16",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "transformers[torch]>=5.27.1",
     "wordcloud>=1.9.6",
 ]
 
