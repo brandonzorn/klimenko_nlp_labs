@@ -4,3 +4,11 @@
 *.odt
 *.png
 *.pdf
+*.parquet
+*.csv
+*.safetensors
+*.npz
+*.npy
+*.json
+*.joblib
+.env
